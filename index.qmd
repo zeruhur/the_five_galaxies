@@ -25,6 +25,7 @@ format:
 
 
 </div>
+<dialog id="map-dialog" class="chart-viewer"></dialog>
 <script src="assets/atlas.js" defer></script>
 <script src="assets/editorial.js" defer></script>
 ```

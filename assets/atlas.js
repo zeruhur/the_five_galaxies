@@ -5,7 +5,7 @@
     img => /\/assets\/(local_group_map|map_\w+)\.svg$/.test(img.src)
   );
   if (!originals.length) return;
-  const dialog = document.createElement('dialog');
+  const dialog = document.getElementById('map-dialog') || document.createElement('dialog');
   dialog.className = 'chart-viewer';
   dialog.setAttribute('aria-labelledby', 'chart-name');
   dialog.innerHTML = `<div class="chart-tools">
