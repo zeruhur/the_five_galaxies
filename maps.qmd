@@ -2,15 +2,16 @@
 title: "Maps"
 format:
   html:
+    css: assets/atlas.css
     toc: true
     toc-depth: 2
 ---
 
 ## The Local Group
 
-Five galaxies. Three million light-years of contested space. Dashed lines are WAN corridors — bidirectional artificial wormholes. Dots mark the node stations at each end. Access can be denied.
+Five galaxies. Three million light-years of contested space. WAN corridors are bidirectional artificial wormholes. Stations at either end can deny access. The corridor between the Magellanic Clouds has been offline since SY 5.151.264.
 
-![](assets/local_group_map.svg)
+![The Local Group](assets/local_group_map.svg)
 
 ---
 
@@ -18,7 +19,7 @@ Five galaxies. Three million light-years of contested space. Dashed lines are WA
 
 Four powers. Aquilaria controls the core and the approaches to every surviving Celestial Dominion structure. The other three work around that fact.
 
-![](assets/map_andromeda.svg)
+![Andromeda](assets/map_andromeda.svg)
 
 ---
 
@@ -26,7 +27,7 @@ Four powers. Aquilaria controls the core and the approaches to every surviving C
 
 The highest density of habitable planets in the Local Group. No single power controls a majority. The Terran Compact is the smallest major player by galactic scale.
 
-![](assets/map_milky_way.svg)
+![Milky Way](assets/map_milky_way.svg)
 
 ---
 
@@ -34,7 +35,7 @@ The highest density of habitable planets in the Local Group. No single power con
 
 Two powers fighting over ruins neither can read, a third that controls the only reliable access to both. Gravitite deposits give Skopalia infrastructure leverage it would lose if anyone decoded the Xalith technology.
 
-![](assets/map_triangulum.svg)
+![Triangulum](assets/map_triangulum.svg)
 
 ---
 
@@ -42,7 +43,7 @@ Two powers fighting over ruins neither can read, a third that controls the only 
 
 Empire of Wrulis in the core, Hetsu clans in the border regions — a situation centuries old that no treaty has resolved. The succession crisis makes everything provisional.
 
-![](assets/map_lmc.svg)
+![Large Magellanic Cloud](assets/map_lmc.svg)
 
 ---
 
@@ -50,7 +51,7 @@ Empire of Wrulis in the core, Hetsu clans in the border regions — a situation 
 
 Four overlapping territorial claims, no dominant power, a galaxy that periodically destroys its own infrastructure through supernovae. The WAN link to the LMC has been dark for three years.
 
-![](assets/map_smc.svg)
+![Small Magellanic Cloud](assets/map_smc.svg)
 
 ---
 
@@ -58,7 +59,7 @@ Four overlapping territorial claims, no dominant power, a galaxy that periodical
 
 The Terran Compact's slice of the Milky Way, SY 5.151.267. Three thousand years of consolidation merged the former human polities into one compact — formally. Earth holds legacy authority; Nova Terra and Chara hold effective power. The Rim Concord marks the outer limit the frontier coalition wants renegotiated.
 
-![](assets/map_orion_arm.svg)
+![Orion's Arm — Human Space](assets/map_orion_arm.svg)
 
 ---
 
@@ -117,4 +118,8 @@ graph TD
 
 Which species are present in which galaxies. Filled = primary territory or native range. Open = secondary presence or outpost. Six major species govern galactic politics; seven minor species occupy specialist roles across Charted Space.
 
-![](assets/map_species.svg)
+![Species Distribution](assets/map_species.svg)
+
+```{=html}
+<script src="assets/atlas.js" defer></script>
+```

@@ -21,6 +21,9 @@ project:
   - assets/editorial.js
   - assets/local_group_map.svg
   - assets/map_*.svg
+  - assets/atlas/
+  - assets/atlas.js
+  - assets/atlas.css
   - assets/mark.png
 website:
   title: The Five Galaxies

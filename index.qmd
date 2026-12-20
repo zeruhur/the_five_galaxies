@@ -8,7 +8,7 @@ format-links: false
 format:
   html:
     anchor-sections: false
-    css: assets/editorial.css
+    css: [assets/editorial.css, assets/atlas.css]
 ---
 
 ```{=html}
@@ -23,7 +23,8 @@ format:
 <section class="section" id="archive"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Reference library</div><h2>Read deeper.</h2></div><p>Explore the complete setting, its history and canonical references.</p></div><div class="archive-grid"><a class="archive-link" href="setting/the_five_galaxies.html"><small>Setting bible</small><h3>The Five Galaxies</h3><p>The complete system-agnostic compendium, including technology, exploration, travel and trade.</p><span class="arrow">Read &amp; download ↗</span></a><a class="archive-link" href="maps.html"><small>Cartography</small><h3>Maps &amp; diagrams</h3><p>Galactic regions, Orion’s Arm, faction relationships and WAN topology.</p><span class="arrow">Open atlas ↗</span></a><a class="archive-link" href="setting/GLOSSARY.html"><small>Reference</small><h3>Glossary</h3><p>Names, species, organizations, technologies and places.</p><span class="arrow">Browse entries ↗</span></a><a class="archive-link" href="orion_timeline.html"><small>Historical reference</small><h3>Beyond the Stars</h3><p>Humanity’s alternate history from early spaceflight through the Age of Orion.</p><span class="arrow">Explore the timeline ↗</span></a></div></div></section>
 <section class="section" id="about"><div class="wrap about"><div><div class="eyebrow">About the project</div><h2>A shared universe.</h2></div><div><p>The Five Galaxies is a system-agnostic space opera setting by Roberto Bisceglie, derived from <em>Plerion: The Five Galaxies</em>. It supports stories at the scale of empires and ordinary people, without assuming that those people are heroes.</p><p>The setting compendium and games are licensed under <a class="arrow" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="arrow" href="https://github.com/zeruhur/the_five_galaxies">Explore the source repository ↗</a></p></div></div></section>
 
-<dialog id="map-dialog" aria-label="Enlarged map"><div class="dlg-bar"><strong id="dialog-name">Local Group</strong><button id="dialog-close">Close ✕</button></div><img id="dialog-img" alt="Enlarged canonical map"></dialog>
+
 </div>
+<script src="assets/atlas.js" defer></script>
 <script src="assets/editorial.js" defer></script>
 ```
