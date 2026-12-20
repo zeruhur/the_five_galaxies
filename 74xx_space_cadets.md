@@ -28,6 +28,10 @@ format:
 
 Version 1.0
 
+::: {.content-visible when-format="html"}
+Prefer the designed, published edition? Find **74XX Space Cadets** on [itch.io](https://zeruhur.itch.io/74xx-space-cadets) or [RPGTrader](https://rpgtrader.com/products/7706/74xx-space-cadets).
+:::
+
 ## THE PREMISE
 
 You are cadets at the GCP Combined Services Academy, a joint institution where member polities of the Galactic Coalition of Peace train officers for shared coalition operations. Your fellow cadets come from a dozen worlds and half as many species. Between rigorous classes, surprise inspections, and interpersonal drama, you'll face real emergencies that test everything you've learned. Manage the politics of polity and species alongside the mechanics of command, forge lasting alliances and bitter rivalries, and prove you have what it takes to graduate and earn your commission among the stars.

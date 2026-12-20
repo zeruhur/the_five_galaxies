@@ -2,97 +2,114 @@ project:
   type: website
   output-dir: _site
   render:
-    - index.qmd
-    - setting/the_five_galaxies.qmd
-    - setting/GLOSSARY.md
-    - maps.qmd
-    - 74xx_oddspace.md
-    - 74xx_space_cadets.md
-    - 74xx_skirmish_cadets.md
-    - 74xx_skirmish_fleet.md
-    - 74xx_grey_channel.md
-    - 74xx_cold_signal.md
-    - 74xx_grey_channel.md
-    - 74xx_star_trader.md
-    - orion_timeline.md
-
+  - index.qmd
+  - setting/the_five_galaxies.qmd
+  - setting/GLOSSARY.md
+  - maps.qmd
+  - 74xx_oddspace.md
+  - 74xx_space_cadets.md
+  - 74xx_skirmish_cadets.md
+  - 74xx_skirmish_fleet.md
+  - 74xx_grey_channel.md
+  - 74xx_cold_signal.md
+  - 74xx_star_trader.md
+  - orion_timeline.md
+  resources:
+  - assets/hero.webp
+  - assets/species.webp
+  - assets/social.jpg
+  - assets/editorial.js
+  - assets/local_group_map.svg
+  - assets/map_*.svg
+  - assets/mark.png
 website:
-  title: "The Five Galaxies"
-  description: "A system-agnostic space opera setting bible"
-  site-url: "https://zeruhur.icu/the_five_galaxies/"
-  repo-url: "https://github.com/zeruhur/the_five_galaxies"
-  repo-actions: [issue]
-
+  title: The Five Galaxies
+  description: Five galaxies. Three million light-years of contested space. One crumbling network holding it together.
+  site-url: https://zeruhur.icu/the_five_galaxies/
+  repo-url: https://github.com/zeruhur/the_five_galaxies
+  repo-actions:
+  - issue
   navbar:
     left:
-      - text: "Setting"
-        href: setting/the_five_galaxies.html
-      - text: "Maps"
-        href: maps.html
-      - text: "Games"
-        href: 74xx_oddspace.html
-      - text: "Glossary"
-        href: setting/GLOSSARY.html
+    - text: Universe
+      href: index.html#universe
+    - text: Atlas
+      href: index.html#atlas
+    - text: Networks
+      href: index.html#network
+    - text: Games
+      href: index.html#games
+    - text: Library
+      href: index.html#archive
+    - text: About
+      href: index.html#about
     right:
-      - icon: github
-        href: https://github.com/zeruhur/the_five_galaxies
-
+    - icon: github
+      href: https://github.com/zeruhur/the_five_galaxies
+    logo: assets/mark.png
   sidebar:
-    style: "docked"
-    background: "dark"
-    title: "Navigation"
+    style: docked
+    title: Navigation
     contents:
-      - section: "Setting"
-        contents:
-          - text: "The Five Galaxies"
-            href: setting/the_five_galaxies.html
-      - section: "Reference"
-        contents:
-          - text: "Maps"
-            href: maps.html
-          - text: "Glossary"
-            href: setting/GLOSSARY.html
-          - text: "Beyond The Stars Timeline"
-            href: orion_timeline.html
-      - section: "Games"
-        contents:
-          - text: "Oddspace"
-            href: 74xx_oddspace.html
-          - text: "Space Cadets"
-            href: 74xx_space_cadets.html
-          - text: "Skirmish: Cadets & Spacers"
-            href: 74xx_skirmish_cadets.html
-          - text: "Skirmish: Fleet"
-            href: 74xx_skirmish_fleet.html
-          - text: "Grey Channel"
-            href: 74xx_grey_channel.html
-          - text: "Cold Signal"
-            href: 74xx_cold_signal.html
-          - text: "Star Trader"
-            href: 74xx_star_trader.html
-
+    - section: Setting
+      contents:
+      - text: The Five Galaxies
+        href: setting/the_five_galaxies.html
+    - section: Reference
+      contents:
+      - text: Maps
+        href: maps.html
+      - text: Glossary
+        href: setting/GLOSSARY.html
+      - text: Beyond The Stars Timeline
+        href: orion_timeline.html
+    - section: Games
+      contents:
+      - text: Oddspace
+        href: 74xx_oddspace.html
+      - text: Space Cadets
+        href: 74xx_space_cadets.html
+      - text: 'Skirmish: Cadets & Spacers'
+        href: 74xx_skirmish_cadets.html
+      - text: 'Skirmish: Fleet'
+        href: 74xx_skirmish_fleet.html
+      - text: Grey Channel
+        href: 74xx_grey_channel.html
+      - text: Cold Signal
+        href: 74xx_cold_signal.html
+      - text: Star Trader
+        href: 74xx_star_trader.html
   page-footer:
-    left: "Roberto Bisceglie — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
-    right: "Derived from *Plerion: The Five Galaxies*"
-
+    left: Roberto Bisceglie — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+    right: 'Derived from *Plerion: The Five Galaxies*'
+  open-graph:
+    image: assets/social.jpg
+  twitter-card:
+    card-style: summary_large_image
+    image: assets/social.jpg
+  favicon: assets/mark.png
 brand: _brand.yml
-
 filters:
-  - _extensions/gfm-callout.lua
-  - _extensions/typst-pagebreak-h1.lua
-
+- _extensions/gfm-callout.lua
+- _extensions/typst-pagebreak-h1.lua
 format:
   html:
     theme:
-      light: [cosmo, assets/custom.scss]
-      dark:  [darkly, assets/custom.scss]
+      dark:
+      - darkly
+      - assets/dark.scss
+      - assets/custom.scss
+      light:
+      - cosmo
+      - assets/light.scss
+      - assets/custom.scss
     toc: true
     toc-depth: 3
-    include-in-header: assets/fonts.html
     format-links:
-      - format: typst
-        text: PDF
-        icon: file-pdf
-      - odt
-      - epub
-      - gfm
+    - format: typst
+      text: PDF
+      icon: file-pdf
+    - odt
+    - epub
+    - gfm
+    respect-user-color-scheme: true

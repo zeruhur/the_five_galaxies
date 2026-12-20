@@ -1,0 +1,50 @@
+name: Review website
+
+on:
+  pull_request:
+    paths:
+      - "**/*.qmd"
+      - "**/*.md"
+      - "_quarto.yml"
+      - "_brand.yml"
+      - "assets/**"
+      - ".github/workflows/preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render website
+        run: quarto render
+      - name: Check homepage and resources
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          class Home(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ids=set()
+                  self.meta={}
+              def handle_starttag(self, tag, attrs):
+                  a=dict(attrs)
+                  if 'id' in a: self.ids.add(a['id'])
+                  if tag=='meta' and a.get('property'): self.meta[a['property']]=a.get('content','')
+          root=Path('_site')
+          p=Home()
+          p.feed((root/'index.html').read_text())
+          assert {'universe','atlas','network','civilizations','games','archive','about','map-dialog'} <= p.ids
+          assert p.meta.get('og:image','').endswith('assets/social.jpg'), p.meta
+          for name in ['hero.webp','species.webp','social.jpg','editorial.js','local_group_map.svg','map_andromeda.svg','map_milky_way.svg','map_triangulum.svg','map_lmc.svg','map_smc.svg']:
+              assert (root/'assets'/name).is_file(), name
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: website-preview
+          path: _site/
