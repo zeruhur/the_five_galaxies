@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+$body-bg: #101820;
+$body-color: #f1eee5;
+$link-color: #94c5dc;
+$navbar-bg: #101820;
+$navbar-fg: #f1eee5;
+$navbar-hl: #94c5dc;
+$border-color: #354653;
+$sidebar-bg: #101820;
+$secondary: #aebcc6;
+/*-- scss:rules --*/
+.navbar, .quarto-sidebar, .nav-footer {background-color:#101820; color:#f1eee5;}
+.navbar .nav-link, .navbar .navbar-brand, .navbar .quarto-color-scheme-toggle {color:#f1eee5;}
+.navbar .nav-link:hover, .navbar .nav-link.active {color:#94c5dc;}
+a {color:#94c5dc;}

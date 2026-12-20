@@ -1,59 +1,29 @@
 ---
 pagetitle: "The Five Galaxies"
-description: "A system-agnostic space opera setting bible"
+description: "Five galaxies. Three million light-years of contested space. One crumbling network holding it together."
 page-layout: full
+sidebar: false
+toc: false
+format-links: false
 format:
   html:
-    toc: false
-format-links: false
+    anchor-sections: false
+    css: assets/editorial.css
 ---
 
-::: {.text-center .py-5}
-# The Five Galaxies
+```{=html}
+<div class="tfg-home">
 
-**A system-agnostic space opera setting bible**
+<section class="hero" id="top"><div class="wrap hero-inner"><div class="eyebrow">Sidereal Year 5.151.267 / 7,396 CE</div><h1>The Five<br>Galaxies</h1><p class="lead">Five galaxies. Three million light-years of contested space. One crumbling network holding it together.</p><p class="sub">A space opera universe of rival civilizations, contested routes and the people who make a living between them.</p><div class="actions"><a class="btn primary" href="#atlas">Explore the atlas <span aria-hidden="true">→</span></a><a class="btn" href="#games">Find your game <span aria-hidden="true">→</span></a></div></div><div class="hero-credit">Concept art · WAN station</div></section>
+<section class="section" id="universe"><div class="wrap intro"><div><div class="eyebrow">Charted Space</div><h2>A universe already in motion.</h2></div><div><p>Empires dispute the rights to ruins they cannot open. On the frontier, stations depend on equipment they cannot replace. Human settlements occupy only a margin of the known galaxies. Between them all, treaties, debt, and access to transit set the terms of everyday life.</p><div class="links"><a class="arrow" href="setting/the_five_galaxies.html">Read the compendium ↗</a><a class="arrow" href="setting/the_five_galaxies.html#the-charted-space">What is Charted Space? ↗</a></div></div></div></section>
+<section class="section" id="atlas"><div class="wrap"><div class="section-head"><div><div class="eyebrow">The Local Group</div><h2>Galactic atlas</h2></div><p>Explore the five galaxies through their political geography, territorial claims and active tensions.</p></div><div class="atlas-layout"><div class="atlas-selector" id="atlas-tabs" role="tablist" aria-label="Choose a galaxy"><button class="atlas-btn" role="tab" id="map-tab-0" aria-selected="true" aria-controls="atlas-panel" data-index="0">Local Group <span>↗</span></button><button class="atlas-btn" role="tab" id="map-tab-1" aria-selected="false" aria-controls="atlas-panel" data-index="1" tabindex="-1">Andromeda <span>↗</span></button><button class="atlas-btn" role="tab" id="map-tab-2" aria-selected="false" aria-controls="atlas-panel" data-index="2" tabindex="-1">Milky Way <span>↗</span></button><button class="atlas-btn" role="tab" id="map-tab-3" aria-selected="false" aria-controls="atlas-panel" data-index="3" tabindex="-1">Triangulum <span>↗</span></button><button class="atlas-btn" role="tab" id="map-tab-4" aria-selected="false" aria-controls="atlas-panel" data-index="4" tabindex="-1">Large Magellanic Cloud <span>↗</span></button><button class="atlas-btn" role="tab" id="map-tab-5" aria-selected="false" aria-controls="atlas-panel" data-index="5" tabindex="-1">Small Magellanic Cloud <span>↗</span></button></div><div class="atlas-display" role="tabpanel" id="atlas-panel" aria-labelledby="map-tab-0"><button class="atlas-img-button" id="zoom-map" aria-label="Enlarge selected canonical map"><img id="map-image" src="assets/local_group_map.svg" alt="Local Group political overview"><span class="zoom">Enlarge ⤢</span></button><div class="atlas-notes"><div><h3 id="map-title">Five galaxies, one contested network.</h3><p id="map-desc">The WAN connects charted space through maintained stations. Control of a node means control of access. The LMC–SMC corridor has been dark for three years.</p></div><a id="map-link" class="arrow" href="setting/the_five_galaxies.html#the-five-galaxies">Read the dossier ↗</a></div></div></div><p class="atlas-foot">Canonical schematics by Roberto Bisceglie. Territorial extents approximate. <a class="arrow" href="maps.html">View all maps &amp; diagrams ↗</a></p></div></section>
+<section class="section" id="network"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Infrastructure &amp; power</div><h2>Who controls the journey?</h2></div><p>Two means of interstellar transit. Neither makes distance irrelevant.</p></div><div class="network"><article><div class="label">Controlled transit</div><h3>Wormhole Access Network</h3><p>Artificial bidirectional wormholes link military, commercial and industrial stations. Their operators set the conditions for passage. A permit revoked can close a frontier.</p><div class="metrics"><div><span>Transit</span><b>Fast</b></div><div><span>Access</span><b>Conditional</b></div><div><span>Exposure</span><b>Logged</b></div></div></article><article><div class="label">Independent transit</div><h3>Oddspace</h3><p>Ships can travel faster than light without a node or permission, but fuel and navigation dictate their range. A misjudged route can end where no rescue is possible.</p><div class="metrics"><div><span>Transit</span><b>Slower</b></div><div><span>Access</span><b>Independent</b></div><div><span>Exposure</span><b>Stranding</b></div></div></article></div><div class="actions"><a class="arrow" href="setting/the_five_galaxies.html#the-wormhole-access-network">Read about the WAN ↗</a><a class="arrow" href="setting/the_five_galaxies.html#oddspace">Explore Oddspace ↗</a><a class="arrow" href="setting/the_five_galaxies.html#travel-and-trade">Travel &amp; trade ↗</a></div></div></section>
+<section class="section" id="civilizations"><div class="wrap species"><div><img class="species-image" src="assets/species.webp" alt="Concept illustration of Lynem and Che-esune civilians at a transit station"><p class="caption">Concept art · a multispecies station concourse</p></div><div class="species-copy"><div class="eyebrow">Species, polities &amp; factions</div><h2>Humanity is not the centre.</h2><p>Six major species shape the political and demographic landscape. Mixed-species administrations coexist with nations that restrict outsiders. Even the scale of a room can determine who belongs there.</p><div class="species-list"><a href="setting/the_five_galaxies.html#lynem">Lynem</a><a href="setting/the_five_galaxies.html#che-esune">Che-esune</a><a href="setting/the_five_galaxies.html#tesu">Tesu</a><a href="setting/the_five_galaxies.html#wrulisu">Wrulisu</a><a href="setting/the_five_galaxies.html#omale">Omale</a><a href="setting/the_five_galaxies.html#hetsu">Hetsu</a></div><div class="power-links"><a class="arrow" href="setting/the_five_galaxies.html#major-species">Species ↗</a><a class="arrow" href="setting/the_five_galaxies.html#major-empires-and-powers">Empires &amp; powers ↗</a><a class="arrow" href="setting/the_five_galaxies.html#major-factions">Factions ↗</a></div></div></div></section>
+<section class="section" id="games"><div class="wrap"><div class="section-head"><div><div class="eyebrow">74XX</div><h2>Play in the Five Galaxies</h2></div><p>Five games and two tactical modules, from academy life to a freighter’s balance sheet. Different ways to inhabit the same universe.</p></div><div class="game-grid"><a class="game-card game-01" href="74xx_oddspace.html"><div class="game-art"><span>74XX</span><strong>O</strong><i></i></div><div class="game-info"><small>Roleplaying game</small><h3>Oddspace</h3><p>Independent spacers take jobs across Charted Space and its fringes, balancing profit, risk, fuel and the powers that control transit.</p><span class="arrow">Read the game ↗</span></div></a><a class="game-card game-02" href="74xx_space_cadets.html"><div class="game-art"><span>74XX</span><strong>SC</strong><i></i></div><div class="game-info"><small>Roleplaying game</small><h3>Space Cadets</h3><p>Train at the GCP Combined Services Academy. Rivalries, alliances, inspections and real emergencies test a multispecies class of future officers.</p><span class="arrow">Read the game ↗</span></div></a><a class="game-card game-03" href="74xx_grey_channel.html"><div class="game-art"><span>74XX</span><strong>GC</strong><i></i></div><div class="game-info"><small>Roleplaying game</small><h3>Grey Channel</h3><p>Intelligence operators work between official records, navigating ambiguous objectives, fragile covers and deniable operations.</p><span class="arrow">Read the game ↗</span></div></a><a class="game-card game-04" href="74xx_cold_signal.html"><div class="game-art"><span>74XX</span><strong>CS</strong><i></i></div><div class="game-info"><small>Roleplaying game</small><h3>Cold Signal</h3><p>Survey teams enter functioning pre-collapse sites on commission. Clients conceal their interests; some operatives return changed.</p><span class="arrow">Read the game ↗</span></div></a><a class="game-card game-05" href="74xx_star_trader.html"><div class="game-art"><span>74XX</span><strong>ST</strong><i></i></div><div class="game-info"><small>Solo trading game</small><h3>Star Trader</h3><p>Your ship is mostly yours. Buy cargo, choose routes and manage debt, faction standing and the cost of reaching the next port.</p><span class="arrow">Read the game ↗</span></div></a><a class="game-card game-06" href="74xx_skirmish_cadets.html"><div class="game-art"><span>74XX</span><strong>C&amp;S</strong><i></i></div><div class="game-info"><small>Tactical module</small><h3>Skirmish: Cadets &amp; Spacers</h3><p>A personal-combat layer for Space Cadets and Oddspace. Bring a squad or crew onto a tactical map, then return to freeform play.</p><span class="arrow">Read the game ↗</span></div></a><a class="game-card game-07" href="74xx_skirmish_fleet.html"><div class="game-art"><span>74XX</span><strong>F</strong><i></i></div><div class="game-info"><small>Tactical module</small><h3>Skirmish: Fleet</h3><p>Extend Oddspace ship combat into squadrons fighting over convoys, WAN nodes and other strategic objectives.</p><span class="arrow">Read the game ↗</span></div></a></div></div></section>
+<section class="section" id="archive"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Reference library</div><h2>Read deeper.</h2></div><p>Explore the complete setting, its history and canonical references.</p></div><div class="archive-grid"><a class="archive-link" href="setting/the_five_galaxies.html"><small>Setting bible</small><h3>The Five Galaxies</h3><p>The complete system-agnostic compendium, including technology, exploration, travel and trade.</p><span class="arrow">Read &amp; download ↗</span></a><a class="archive-link" href="maps.html"><small>Cartography</small><h3>Maps &amp; diagrams</h3><p>Galactic regions, Orion’s Arm, faction relationships and WAN topology.</p><span class="arrow">Open atlas ↗</span></a><a class="archive-link" href="setting/GLOSSARY.html"><small>Reference</small><h3>Glossary</h3><p>Names, species, organizations, technologies and places.</p><span class="arrow">Browse entries ↗</span></a><a class="archive-link" href="orion_timeline.html"><small>Historical reference</small><h3>Beyond the Stars</h3><p>Humanity’s alternate history from early spaceflight through the Age of Orion.</p><span class="arrow">Explore the timeline ↗</span></a></div></div></section>
+<section class="section" id="about"><div class="wrap about"><div><div class="eyebrow">About the project</div><h2>A shared universe.</h2></div><div><p>The Five Galaxies is a system-agnostic space opera setting by Roberto Bisceglie, derived from <em>Plerion: The Five Galaxies</em>. It supports stories at the scale of empires and ordinary people, without assuming that those people are heroes.</p><p>The setting compendium and games are licensed under <a class="arrow" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="arrow" href="https://github.com/zeruhur/the_five_galaxies">Explore the source repository ↗</a></p></div></div></section>
 
-Five galaxies. Three million light-years of contested space. One crumbling network holding it together.
-:::
-
----
-
-::: {.grid .gap-4 .py-4}
-
-::: {.g-col-12 .g-col-md-4}
-::: {.card .p-4 .h-100}
-#### The Setting
-
-The Local Group spans five connected galaxies — the Milky Way, Andromeda, Triangulum, and the Magellanic Clouds. Each is politically distinct. Each is described at the level of powers, pressures, and available stories.
-
-[Start with the Introduction →](setting/the_five_galaxies.html)
-:::
-:::
-
-::: {.g-col-12 .g-col-md-4}
-::: {.card .p-4 .h-100}
-#### Species & Factions
-
-Dozens of species. Empires built on denial and debt. Factions that operate across galaxy lines. Humans are a minor player.
-
-[Major Species →](setting/the_five_galaxies.html#major-species) · [Factions →](setting/the_five_galaxies.html#major-factions)
-:::
-:::
-
-::: {.g-col-12 .g-col-md-4}
-::: {.card .p-4 .h-100}
-#### Infrastructure
-
-The Wormhole Access Network binds charted space together — and access can be revoked. Oddspace is the FTL medium ships traverse at cost and risk. Both are leverage.
-
-[Travel & Trade →](setting/the_five_galaxies.html#travel-and-trade) · [Technology →](setting/the_five_galaxies.html#technology-and-resources)
-:::
-:::
-
-:::
-
----
-
-::: {.text-muted .small .text-center}
-Derived from *Plerion: The Five Galaxies* by Roberto Bisceglie — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-:::
+<dialog id="map-dialog" aria-label="Enlarged map"><div class="dlg-bar"><strong id="dialog-name">Local Group</strong><button id="dialog-close">Close ✕</button></div><img id="dialog-img" alt="Enlarged canonical map"></dialog>
+</div>
+<script src="assets/editorial.js" defer></script>
+```

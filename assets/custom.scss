@@ -1,71 +1,18 @@
 /*-- scss:defaults --*/
-
-// Typography
-$font-family-sans-serif: 'Lexend', system-ui, sans-serif !default;
-$headings-font-family: 'Orbitron', sans-serif !default;
-$headings-font-weight: 500 !default;
-$font-weight-base: 300 !default;
-$line-height-base: 1.7 !default;
-
-// Dark theme palette
-$dark-bg: #0d0f1a;
-$nebula: #1a1f3a;
-$accent: #4a9eff;
-$accent-warm: #ff7e47;
+$font-family-sans-serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$headings-font-family: $font-family-sans-serif;
+$headings-font-weight: 550;
+$font-weight-base: 400;
+$line-height-base: 1.65;
 
 /*-- scss:rules --*/
-
-// Force heading font everywhere
-h1, h2, h3, h4, h5, h6,
-.h1, .h2, .h3, .h4, .h5, .h6 {
-  font-family: 'Orbitron', sans-serif;
-  letter-spacing: 0.03em;
-}
-
-// Navbar brand
-.navbar-brand {
-  font-family: 'Orbitron', sans-serif;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-}
-
-// Sidebar headings
-.sidebar-title {
-  font-family: 'Orbitron', sans-serif;
-  font-weight: 700;
-  font-size: 0.85rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-// TOC headings
-#TOC .sidebar-title {
-  font-family: 'Orbitron', sans-serif;
-}
-
-// Code stays monospace
-code, pre, .sourceCode {
-  font-family: 'JetBrains Mono', 'Fira Code', monospace;
-}
-
-// Slightly tighten Orbitron at large sizes
-h1 { font-size: 1.9rem; }
-h2 { font-size: 1.45rem; }
-h3 { font-size: 1.2rem; }
-
-// Dark mode sidebar only
-.quarto-dark .quarto-sidebar {
-  background-color: $dark-bg;
-}
-
-// "Other Formats" links get moved into #quarto-margin-sidebar by
-// assets/format-links-top.html. On mobile, #quarto-margin-sidebar is a grid
-// item of #quarto-content.page-columns (grid-column: body-end/page-end), so
-// overriding its own grid-column just reshuffles it within the grid — it
-// still renders as a narrow right-hand strip. Break the grid entirely
-// instead: #quarto-margin-sidebar sits *before* <main id=
-// "quarto-document-content"> in the DOM, so falling back to normal block
-// flow naturally stacks it as a full-width column above the article body.
+.navbar-brand {font-weight:750; letter-spacing:.075em; text-transform:uppercase; font-size:.85rem;}
+.navbar-logo {max-height:34px; width:auto;}
+.navbar {border-bottom:1px solid var(--bs-border-color);}
+.sidebar-title {font-weight:700; font-size:.85rem; letter-spacing:.08em;text-transform:uppercase;}
+h1,h2,h3 {letter-spacing:-.025em;}
+code,pre,.sourceCode {font-family:ui-monospace, SFMono-Regular, Consolas, monospace;}
+/* Keep the alternative-format controls readable on narrow document pages. */
 @media (max-width: 991.98px) {
   #quarto-content.page-columns {
     display: block !important;
@@ -86,7 +33,7 @@ h3 { font-size: 1.2rem; }
     width: 100% !important;
     margin-bottom: 2rem !important;
     padding-bottom: 1.5rem;
-    border-bottom: 1px solid #dee2e6;
+    border-bottom: 1px solid var(--bs-border-color);
   }
 
   .quarto-alternate-formats ul {
