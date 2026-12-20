@@ -1,0 +1,1866 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Roberto Bisceglie">
+<meta name="dcterms.date" content="2026-08-05">
+
+<title>74XX SKIRMISH - FLEET – The Five Galaxies</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./assets/mark.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-57b4ada11bb623835f13825aad6aa9c0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-9bb869f10642874cc419e1bdf0962fc0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<meta property="og:title" content="74XX SKIRMISH - FLEET – The Five Galaxies">
+<meta property="og:description" content="Five galaxies. Three million light-years of contested space. One crumbling network holding it together.">
+<meta property="og:image" content="https://zeruhur.icu/the_five_galaxies/assets/social.jpg">
+<meta property="og:site_name" content="The Five Galaxies">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="74XX SKIRMISH - FLEET – The Five Galaxies">
+<meta name="twitter:description" content="Five galaxies. Three million light-years of contested space. One crumbling network holding it together.">
+<meta name="twitter:image" content="https://zeruhur.icu/the_five_galaxies/assets/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-dark"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = true;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./assets/mark.png" alt="" class="navbar-logo light-content">
+    <img src="./assets/mark.png" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">The Five Galaxies</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#universe"> 
+<span class="menu-text">Universe</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#atlas"> 
+<span class="menu-text">Atlas</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#network"> 
+<span class="menu-text">Networks</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#games"> 
+<span class="menu-text">Games</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#archive"> 
+<span class="menu-text">Library</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#about"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/zeruhur/the_five_galaxies"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./74xx_oddspace.html">Games</a></li><li class="breadcrumb-item"><a href="./74xx_skirmish_fleet.html">Skirmish: Fleet</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Setting</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./setting/the_five_galaxies.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The Five Galaxies</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Reference</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./maps.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Maps</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./setting/GLOSSARY.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./orion_timeline.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Beyond The Stars Timeline</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Games</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./74xx_oddspace.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Oddspace</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./74xx_space_cadets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Space Cadets</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./74xx_skirmish_cadets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Skirmish: Cadets &amp; Spacers</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./74xx_skirmish_fleet.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Skirmish: Fleet</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./74xx_grey_channel.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Grey Channel</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./74xx_cold_signal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Cold Signal</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./74xx_star_trader.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Star Trader</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#xx-skirmish-fleet" id="toc-xx-skirmish-fleet" class="nav-link active" data-scroll-target="#xx-skirmish-fleet">74XX SKIRMISH: FLEET</a>
+  <ul class="collapse">
+  <li><a href="#compatibility" id="toc-compatibility" class="nav-link" data-scroll-target="#compatibility">COMPATIBILITY</a></li>
+  <li><a href="#rules" id="toc-rules" class="nav-link" data-scroll-target="#rules">RULES</a>
+  <ul class="collapse">
+  <li><a href="#objective" id="toc-objective" class="nav-link" data-scroll-target="#objective">OBJECTIVE</a></li>
+  <li><a href="#turn-structure" id="toc-turn-structure" class="nav-link" data-scroll-target="#turn-structure">TURN STRUCTURE</a></li>
+  <li><a href="#movement-range-bands" id="toc-movement-range-bands" class="nav-link" data-scroll-target="#movement-range-bands">MOVEMENT &amp; RANGE BANDS</a></li>
+  </ul></li>
+  <li><a href="#combat" id="toc-combat" class="nav-link" data-scroll-target="#combat">COMBAT</a>
+  <ul class="collapse">
+  <li><a href="#attacking" id="toc-attacking" class="nav-link" data-scroll-target="#attacking">ATTACKING</a></li>
+  <li><a href="#evasion" id="toc-evasion" class="nav-link" data-scroll-target="#evasion">EVASION</a></li>
+  <li><a href="#shipboard-actions" id="toc-shipboard-actions" class="nav-link" data-scroll-target="#shipboard-actions">SHIPBOARD ACTIONS</a></li>
+  <li><a href="#boarding" id="toc-boarding" class="nav-link" data-scroll-target="#boarding">BOARDING</a></li>
+  <li><a href="#chase-escape" id="toc-chase-escape" class="nav-link" data-scroll-target="#chase-escape">CHASE &amp; ESCAPE</a></li>
+  </ul></li>
+  <li><a href="#hull-shields-damage" id="toc-hull-shields-damage" class="nav-link" data-scroll-target="#hull-shields-damage">HULL, SHIELDS &amp; DAMAGE</a>
+  <ul class="collapse">
+  <li><a href="#damage-effects" id="toc-damage-effects" class="nav-link" data-scroll-target="#damage-effects">DAMAGE EFFECTS</a></li>
+  <li><a href="#shields-armor-plating" id="toc-shields-armor-plating" class="nav-link" data-scroll-target="#shields-armor-plating">SHIELDS &amp; ARMOR PLATING</a></li>
+  </ul></li>
+  <li><a href="#special-rules" id="toc-special-rules" class="nav-link" data-scroll-target="#special-rules">SPECIAL RULES</a>
+  <ul class="collapse">
+  <li><a href="#reinforcements" id="toc-reinforcements" class="nav-link" data-scroll-target="#reinforcements">REINFORCEMENTS</a></li>
+  <li><a href="#environmental-hazards" id="toc-environmental-hazards" class="nav-link" data-scroll-target="#environmental-hazards">ENVIRONMENTAL HAZARDS</a></li>
+  </ul></li>
+  <li><a href="#objectives-scenarios" id="toc-objectives-scenarios" class="nav-link" data-scroll-target="#objectives-scenarios">OBJECTIVES &amp; SCENARIOS</a></li>
+  <li><a href="#fleet-building" id="toc-fleet-building" class="nav-link" data-scroll-target="#fleet-building">FLEET BUILDING</a>
+  <ul class="collapse">
+  <li><a href="#ship-types-costs" id="toc-ship-types-costs" class="nav-link" data-scroll-target="#ship-types-costs">SHIP TYPES &amp; COSTS</a></li>
+  <li><a href="#ship-weapons-systems" id="toc-ship-weapons-systems" class="nav-link" data-scroll-target="#ship-weapons-systems">SHIP WEAPONS &amp; SYSTEMS</a></li>
+  <li><a href="#crew-specialists" id="toc-crew-specialists" class="nav-link" data-scroll-target="#crew-specialists">CREW &amp; SPECIALISTS</a></li>
+  </ul></li>
+  <li><a href="#campaigns-fleets" id="toc-campaigns-fleets" class="nav-link" data-scroll-target="#campaigns-fleets">CAMPAIGNS &amp; FLEETS</a>
+  <ul class="collapse">
+  <li><a href="#your-flotilla" id="toc-your-flotilla" class="nav-link" data-scroll-target="#your-flotilla">YOUR FLOTILLA</a></li>
+  <li><a href="#fleet-roles" id="toc-fleet-roles" class="nav-link" data-scroll-target="#fleet-roles">FLEET ROLES</a></li>
+  <li><a href="#fleet-base" id="toc-fleet-base" class="nav-link" data-scroll-target="#fleet-base">FLEET BASE</a></li>
+  <li><a href="#campaign-turn-sequence" id="toc-campaign-turn-sequence" class="nav-link" data-scroll-target="#campaign-turn-sequence">CAMPAIGN TURN SEQUENCE</a></li>
+  <li><a href="#ship-crew-development" id="toc-ship-crew-development" class="nav-link" data-scroll-target="#ship-crew-development">SHIP &amp; CREW DEVELOPMENT</a></li>
+  <li><a href="#advancement-tracks" id="toc-advancement-tracks" class="nav-link" data-scroll-target="#advancement-tracks">ADVANCEMENT TRACKS</a></li>
+  <li><a href="#mission-generation" id="toc-mission-generation" class="nav-link" data-scroll-target="#mission-generation">MISSION GENERATION</a></li>
+  <li><a href="#faction-system" id="toc-faction-system" class="nav-link" data-scroll-target="#faction-system">FACTION SYSTEM</a></li>
+  <li><a href="#advanced-campaign-rules" id="toc-advanced-campaign-rules" class="nav-link" data-scroll-target="#advanced-campaign-rules">ADVANCED CAMPAIGN RULES</a></li>
+  <li><a href="#campaign-victory-conditions" id="toc-campaign-victory-conditions" class="nav-link" data-scroll-target="#campaign-victory-conditions">CAMPAIGN VICTORY CONDITIONS</a></li>
+  <li><a href="#quick-reference" id="toc-quick-reference" class="nav-link" data-scroll-target="#quick-reference">QUICK REFERENCE</a></li>
+  </ul></li>
+  <li><a href="#solo-rules" id="toc-solo-rules" class="nav-link" data-scroll-target="#solo-rules">SOLO RULES</a>
+  <ul class="collapse">
+  <li><a href="#setup" id="toc-setup" class="nav-link" data-scroll-target="#setup">SETUP</a></li>
+  <li><a href="#ai-squadron-templates" id="toc-ai-squadron-templates" class="nav-link" data-scroll-target="#ai-squadron-templates">AI SQUADRON TEMPLATES</a></li>
+  <li><a href="#ai-turn-sequence" id="toc-ai-turn-sequence" class="nav-link" data-scroll-target="#ai-turn-sequence">AI TURN SEQUENCE</a></li>
+  <li><a href="#ai-behavior-rules" id="toc-ai-behavior-rules" class="nav-link" data-scroll-target="#ai-behavior-rules">AI BEHAVIOR RULES</a></li>
+  <li><a href="#mission-specific-ai-behavior" id="toc-mission-specific-ai-behavior" class="nav-link" data-scroll-target="#mission-specific-ai-behavior">MISSION-SPECIFIC AI BEHAVIOR</a></li>
+  <li><a href="#ai-difficulty-scaling" id="toc-ai-difficulty-scaling" class="nav-link" data-scroll-target="#ai-difficulty-scaling">AI DIFFICULTY SCALING</a></li>
+  <li><a href="#random-events" id="toc-random-events" class="nav-link" data-scroll-target="#random-events">RANDOM EVENTS</a></li>
+  <li><a href="#campaign-rules-solo" id="toc-campaign-rules-solo" class="nav-link" data-scroll-target="#campaign-rules-solo">CAMPAIGN RULES (SOLO)</a></li>
+  <li><a href="#ai-personality-variants" id="toc-ai-personality-variants" class="nav-link" data-scroll-target="#ai-personality-variants">AI PERSONALITY VARIANTS</a></li>
+  <li><a href="#quick-reference-solo" id="toc-quick-reference-solo" class="nav-link" data-scroll-target="#quick-reference-solo">QUICK REFERENCE (SOLO)</a></li>
+  </ul></li>
+  <li><a href="#addendum-switching-from-oddspace" id="toc-addendum-switching-from-oddspace" class="nav-link" data-scroll-target="#addendum-switching-from-oddspace">ADDENDUM: SWITCHING FROM ODDSPACE</a>
+  <ul class="collapse">
+  <li><a href="#when-to-switch" id="toc-when-to-switch" class="nav-link" data-scroll-target="#when-to-switch">WHEN TO SWITCH</a></li>
+  <li><a href="#ship-conversion" id="toc-ship-conversion" class="nav-link" data-scroll-target="#ship-conversion">SHIP CONVERSION</a></li>
+  <li><a href="#opposition-conversion" id="toc-opposition-conversion" class="nav-link" data-scroll-target="#opposition-conversion">OPPOSITION CONVERSION</a></li>
+  <li><a href="#condition-conversion" id="toc-condition-conversion" class="nav-link" data-scroll-target="#condition-conversion">CONDITION CONVERSION</a></li>
+  <li><a href="#narrative-to-tactical" id="toc-narrative-to-tactical" class="nav-link" data-scroll-target="#narrative-to-tactical">NARRATIVE TO TACTICAL</a></li>
+  <li><a href="#returning-to-narrative" id="toc-returning-to-narrative" class="nav-link" data-scroll-target="#returning-to-narrative">RETURNING TO NARRATIVE</a></li>
+  </ul></li>
+  <li><a href="#license" id="toc-license" class="nav-link" data-scroll-target="#license">LICENSE</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/zeruhur/the_five_galaxies/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div><div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="74xx_skirmish_fleet.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li><li><a href="74xx_skirmish_fleet.odt"><i class="bi bi-file"></i>OpenOffice</a></li><li><a href="74xx_skirmish_fleet.epub"><i class="bi bi-file"></i>ePub</a></li><li><a href="74xx_skirmish_fleet-gfm.md"><i class="bi bi-file-code"></i>Github (GFM)</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./74xx_oddspace.html">Games</a></li><li class="breadcrumb-item"><a href="./74xx_skirmish_fleet.html">Skirmish: Fleet</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">74XX SKIRMISH - FLEET</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Roberto Bisceglie </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">August 5, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="xx-skirmish-fleet" class="level1">
+<h1>74XX SKIRMISH: FLEET</h1>
+<p><em>A ship-to-ship skirmish game set in the Five Galaxies, built on 74XX Oddspace’s ship combat rules. Drop into Fleet Skirmish when a conflict scales past crew and cargo into hulls and squadrons; return to freeform play once it’s resolved.</em></p>
+<section id="compatibility" class="level2">
+<h2 class="anchored" data-anchor-id="compatibility">COMPATIBILITY</h2>
+<p>This module extends 74XX Oddspace’s Ships in Combat rules (Agility, Firepower, module breaks, Evasion, Hack, Repair, Command, Chase &amp; Escape) rather than replacing them. A ship statted for Oddspace drops onto the tactical map with no conversion. Crew skill bonuses (Shoot d8+, Pilot d8+, Repair d8+, Hack d8+, Command d8+) work exactly as written there.</p>
+<p>Boarding actions hand off to personal-combat rules directly: use 24XX Skirmish, or 74XX Skirmish: Cadets &amp; Spacers if the boarding party is built from Space Cadets or Oddspace characters.</p>
+</section>
+<section id="rules" class="level2">
+<h2 class="anchored" data-anchor-id="rules">RULES</h2>
+<section id="objective" class="level3">
+<h3 class="anchored" data-anchor-id="objective">OBJECTIVE</h3>
+<p>Players control a squadron of ships, fighting over strategic objectives: a WAN node, a convoy, a system’s approach, a derelict. Victory conditions depend on the mission.</p>
+</section>
+<section id="turn-structure" class="level3">
+<h3 class="anchored" data-anchor-id="turn-structure">TURN STRUCTURE</h3>
+<ul>
+<li>Both sides roll a d20. The higher roll chooses to go first or second.</li>
+<li>Players alternate activating one ship at a time.</li>
+<li>On a ship’s turn, it takes a Maneuver and 1 Action:
+<ul>
+<li><strong>Fire Weapons</strong> (see ATTACKING)</li>
+<li><strong>Evade</strong> (see EVASION — cannot be combined with Fire Weapons the same turn)</li>
+<li><strong>Use a System</strong> (Repair, Hack, Command — see SHIPBOARD ACTIONS)</li>
+<li><strong>Interact</strong> (dock, deploy fighters, board, activate an objective)</li>
+</ul></li>
+<li>A ship can sacrifice its Maneuver for an extra Action.</li>
+</ul>
+</section>
+<section id="movement-range-bands" class="level3">
+<h3 class="anchored" data-anchor-id="movement-range-bands">MOVEMENT &amp; RANGE BANDS</h3>
+<p>Void combat doesn’t use inches. Track distance in four bands: <strong>Close, Medium, Long, Extreme.</strong></p>
+<ul>
+<li>A Maneuver moves a ship one band closer or farther, or holds position while changing facing.</li>
+<li>Small ships (Courier, Fighter, Racer) may move two bands per Maneuver.</li>
+<li>Large ships (Freighter, Cruiser) may not move and fire in the same turn without sacrificing their Action to it (Bulky, on the ship scale).</li>
+<li><strong>Extreme range</strong>: attacker rolls one die size lower. <strong>Close range</strong>: Blast weapons hit the firing ship’s own squadron unless it’s alone in the band.</li>
+</ul>
+</section>
+</section>
+<section id="combat" class="level2">
+<h2 class="anchored" data-anchor-id="combat">COMBAT</h2>
+<section id="attacking" class="level3">
+<h3 class="anchored" data-anchor-id="attacking">ATTACKING</h3>
+<p>Reuses Oddspace’s ship combat core directly.</p>
+<ul>
+<li>The attacking ship rolls its Firepower dice, each a d6. Take the highest result. A crew member with <strong>Shoot d8+</strong> adds one extra d6.</li>
+<li>Range modifies the die size, not the dice pool: at Extreme range, roll one size lower (d6→d4); a <strong>targeting system</strong> upgrade (see SHIP WEAPONS &amp; SYSTEMS) cancels this penalty.</li>
+<li>Compare the result:
+<ul>
+<li><strong>1–2 (Disaster)</strong>: Weapon malfunction, dangerous overshoot, or exposed position. The GM introduces a complication for the attacker.</li>
+<li><strong>3–4 (Setback)</strong>: A partial hit. The defender takes a glancing blow: choose to absorb it as a broken module, or pull back a range band and lose ground.</li>
+<li><strong>5+ (Hit)</strong>: The defending ship takes a hit. The defender’s crew chooses which module breaks.</li>
+</ul></li>
+</ul>
+</section>
+<section id="evasion" class="level3">
+<h3 class="anchored" data-anchor-id="evasion">EVASION</h3>
+<p>Rather than accepting a hit, the defending ship’s pilot declares Evasion as their Action for the turn (it cannot be reactive; a ship not planning to evade this round eats hits normally).</p>
+<ul>
+<li>Roll the ship’s <strong>Agility die</strong>. A crew member with <strong>Pilot d8+</strong> adds one extra d6.</li>
+<li><strong>5+</strong>: Clean evasion. No hit.</li>
+<li><strong>3–4</strong>: Partial evasion. The hit lands but the defender chooses which module breaks.</li>
+<li><strong>1–2</strong>: Failed evasion. The hit lands and the attacker gains a positional advantage: add a d6 to their next attack.</li>
+</ul>
+</section>
+<section id="shipboard-actions" class="level3">
+<h3 class="anchored" data-anchor-id="shipboard-actions">SHIPBOARD ACTIONS</h3>
+<p>Crew not piloting or manning guns can take one of these as the ship’s Action instead of firing or evading:</p>
+<ul>
+<li><strong>Repair (d8+)</strong>: Attempt to restore one broken module. On 5+, it comes back online. On 3–4, it’s jury-rigged for d6 rounds, then breaks again.</li>
+<li><strong>Hack (d8+)</strong>: Electronic warfare against a ship at Close or Medium range. On 5+, the target’s Agility die steps down one size (d10→d8→d6→d4) until end of round. On 1–2, the attempt is traced and that ship gains Heat with the target’s jurisdiction if applicable.</li>
+<li><strong>Command (d8+)</strong>: Coordinate the crew. On 5+, one other crew member gets an extra d6 on their action this round.</li>
+</ul>
+</section>
+<section id="boarding" class="level3">
+<h3 class="anchored" data-anchor-id="boarding">BOARDING</h3>
+<p>To board, a ship must be at Close range with a target that is Grazed or worse (a module already broken) or willingly grappled.</p>
+<ul>
+<li>The boarding ship’s pilot rolls Pilot (d8+ preferred) to close and grapple. 5+ grapples cleanly; 3–4 grapples but the boarding party takes 1 damage from a rough dock; 1–2 fails and the boarding ship is exposed at Close range next turn.</li>
+<li>Once grappled, resolve the fight with personal-combat rules (24XX Skirmish or 74XX Skirmish: Cadets &amp; Spacers). The boarded ship’s crew fights as a squad built from its actual crew complement; an unmanned or minimally-crewed prize ship uses the OPPOSITION CONVERSION table from the personal-combat module.</li>
+<li>A ship taken by boarding switches sides for the rest of the engagement, crewed by whichever boarding party holds the bridge.</li>
+</ul>
+</section>
+<section id="chase-escape" class="level3">
+<h3 class="anchored" data-anchor-id="chase-escape">CHASE &amp; ESCAPE</h3>
+<p>Reuses Oddspace directly: both ships roll their Agility die; Pilot d8+ adds an extra d6. Take the highest. The winner chooses: maintain pursuit, or break away cleanly. A ship with Firepower 0 always applies its Agility die to escape.</p>
+</section>
+</section>
+<section id="hull-shields-damage" class="level2">
+<h2 class="anchored" data-anchor-id="hull-shields-damage">HULL, SHIELDS &amp; DAMAGE</h2>
+<section id="damage-effects" class="level3">
+<h3 class="anchored" data-anchor-id="damage-effects">DAMAGE EFFECTS</h3>
+<p>When a module breaks and the crew cannot or will not absorb it, roll 1d6 (reused from Oddspace):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 55%">
+<col style="width: 44%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">d6</th>
+<th style="text-align: left;">Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">A secondary module goes offline until repaired.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">A weapon is disabled until repaired.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Fire breaks out aboard. Anyone in the area takes harm each round until extinguished.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Engines hit. The ship cannot maneuver; if in atmosphere, it falls.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">Hull breached. Anyone in the affected area is exposed to vacuum.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: left;">Controls explode. Any crew member at the controls takes harm immediately.</td>
+</tr>
+</tbody>
+</table>
+<p>A ship that takes a Hit while every module already tracks a prior break is <strong>Crippled</strong>: it can still fire and move but rolls its Firepower and Agility dice one size lower until repaired. A Crippled ship hit again is <strong>Derelict</strong>: it’s out of the fight, and boarding it no longer requires a grapple roll.</p>
+</section>
+<section id="shields-armor-plating" class="level3">
+<h3 class="anchored" data-anchor-id="shields-armor-plating">SHIELDS &amp; ARMOR PLATING</h3>
+<p>Not every ship runs bare per Oddspace’s core rule; Fleet Skirmish adds two point-cost upgrades that sit in front of the module-break sequence:</p>
+<ul>
+<li><strong>Screen</strong> (deflector/energy shield): Absorbs the first Hit each engagement without breaking a module or triggering the Damage Effects table. Recharges between missions, not between rounds.</li>
+<li><strong>Armor Plating</strong>: The ship can absorb one additional Hit as a broken module before becoming Crippled (i.e., it takes one more hit to Cripple it).</li>
+</ul>
+</section>
+</section>
+<section id="special-rules" class="level2">
+<h2 class="anchored" data-anchor-id="special-rules">SPECIAL RULES</h2>
+<section id="reinforcements" class="level3">
+<h3 class="anchored" data-anchor-id="reinforcements">REINFORCEMENTS</h3>
+<p>In longer engagements, a destroyed or Derelict ship’s squadron may receive a replacement vessel after 2 rounds, representing a picket ship arriving late or a reserve launching from a carrier.</p>
+</section>
+<section id="environmental-hazards" class="level3">
+<h3 class="anchored" data-anchor-id="environmental-hazards">ENVIRONMENTAL HAZARDS</h3>
+<ul>
+<li><strong>Debris Field / Asteroid Belt</strong>: Ships at Close range roll an extra d6 for Evasion but attacking through the field forces the attacker’s die one size lower.</li>
+<li><strong>Nebula / Ion Storm</strong>: Sensors degrade. All attacks beyond Medium range automatically miss; Hack actions fail automatically.</li>
+<li><strong>Gravity Well</strong>: Ships cannot move to Extreme range while inside one; a Disaster on any roll while deep in a well risks being pulled toward the mass.</li>
+<li><strong>WAN Node Disruption</strong>: A contested or damaged node forces any ship attempting to jump through it to roll as though in Oddspace Transit (see 74XX Oddspace) instead of departing cleanly.</li>
+<li><strong>Xalith Rift Anomaly</strong>: Once per engagement, the GM may declare that a system behaves as though already broken, or that a broken system spontaneously restores, no roll, no warning. The Rift does not explain itself.</li>
+</ul>
+</section>
+</section>
+<section id="objectives-scenarios" class="level2">
+<h2 class="anchored" data-anchor-id="objectives-scenarios">OBJECTIVES &amp; SCENARIOS</h2>
+<p>Each engagement lasts 3–5 rounds and uses one of the following missions:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Mission</th>
+<th style="text-align: center;">Objective</th>
+<th style="text-align: center;">Win Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">Fleet Engagement</td>
+<td style="text-align: center;">Destroy or cripple the enemy squadron</td>
+<td style="text-align: center;">Last squadron with an operational ship</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Blockade Run</td>
+<td style="text-align: center;">Get a designated ship off the far edge of the map</td>
+<td style="text-align: center;">The ship exits the field</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Convoy Raid</td>
+<td style="text-align: center;">Cripple or board designated cargo ships</td>
+<td style="text-align: center;">Control (destroy or board) half the convoy</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Node Control</td>
+<td style="text-align: center;">Hold position at the WAN node for 2 rounds</td>
+<td style="text-align: center;">Control the node when the clock runs out</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Boarding Action</td>
+<td style="text-align: center;">Seize or defend a specific vessel’s bridge</td>
+<td style="text-align: center;">Control the bridge, or repel every boarder</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Salvage Race</td>
+<td style="text-align: center;">Reach and secure a derelict or Xalith wreck</td>
+<td style="text-align: center;">First ship to grapple and hold the wreck for 1 round</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="fleet-building" class="level2">
+<h2 class="anchored" data-anchor-id="fleet-building">FLEET BUILDING</h2>
+<section id="ship-types-costs" class="level3">
+<h3 class="anchored" data-anchor-id="ship-types-costs">SHIP TYPES &amp; COSTS</h3>
+<p>Point costs are drawn from each hull’s Agility, Firepower, and role, using the ship types already defined in 74XX Oddspace. A squadron gets <strong>20 points</strong>, 2–5 ships.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Ship</th>
+<th style="text-align: center;">Size</th>
+<th style="text-align: center;">Agility</th>
+<th style="text-align: center;">Firepower</th>
+<th style="text-align: center;">Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">Racer</td>
+<td style="text-align: center;">Small</td>
+<td style="text-align: center;">d12</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">3 pts</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Fighter</td>
+<td style="text-align: center;">Small</td>
+<td style="text-align: center;">d8</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">5 pts</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Courier</td>
+<td style="text-align: center;">Small</td>
+<td style="text-align: center;">d10</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">4 pts</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Yacht</td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;">d8</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">3 pts</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Explorer</td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;">d6</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">6 pts</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Trader</td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;">d6</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">4 pts</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Passenger Cargo</td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;">d6</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">4 pts</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Miner</td>
+<td style="text-align: center;">Medium</td>
+<td style="text-align: center;">d4</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2 pts</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Freighter</td>
+<td style="text-align: center;">Large</td>
+<td style="text-align: center;">d4</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">5 pts</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Cruiser</td>
+<td style="text-align: center;">Large</td>
+<td style="text-align: center;">d6</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">10 pts</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fighters</strong> have no Odd Drive and must start the engagement already deployed from a carrying ship (typically a Cruiser); they don’t count against that ship’s own point cost, but a squadron can field at most one fighter per Cruiser fielded.</p>
+</section>
+<section id="ship-weapons-systems" class="level3">
+<h3 class="anchored" data-anchor-id="ship-weapons-systems">SHIP WEAPONS &amp; SYSTEMS</h3>
+<p>Upgrades modify a hull’s stats or add capability. A ship may take upgrades up to half its base point cost (round up).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">System</th>
+<th style="text-align: center;">Effect</th>
+<th style="text-align: center;">Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">Extra Weapon Battery</td>
+<td style="text-align: center;">+1 Firepower die</td>
+<td style="text-align: center;">2 pts</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Targeting System</td>
+<td style="text-align: center;">Cancels the Extreme-range attack penalty</td>
+<td style="text-align: center;">2 pts</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Screen (shield)</td>
+<td style="text-align: center;">Absorbs the first Hit each engagement</td>
+<td style="text-align: center;">2 pts</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Armor Plating</td>
+<td style="text-align: center;">Ship can absorb one extra Hit before Crippled</td>
+<td style="text-align: center;">2 pts</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Drive Booster</td>
+<td style="text-align: center;">+1 range band of movement per Maneuver</td>
+<td style="text-align: center;">2 pts</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Countermeasure Suite</td>
+<td style="text-align: center;">Hack attempts against this ship roll one size lower</td>
+<td style="text-align: center;">1 pt</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Point-Defense Grid</td>
+<td style="text-align: center;">Once per engagement, negate an incoming Hit automatically (no roll)</td>
+<td style="text-align: center;">3 pts</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Boarding Tubes</td>
+<td style="text-align: center;">This ship’s boarding rolls take the higher of two dice</td>
+<td style="text-align: center;">1 pt</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Cargo Hold (converted)</td>
+<td style="text-align: center;">Carry a boarding party or salvage without a dedicated transport</td>
+<td style="text-align: center;">1 pt</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="crew-specialists" class="level3">
+<h3 class="anchored" data-anchor-id="crew-specialists">CREW &amp; SPECIALISTS</h3>
+<p>A crew’s skill bonuses cost points, drawn from either Oddspace archetypes or Cadets specialties (see 74XX Skirmish: Cadets &amp; Spacers for direct stat conversion):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Crew Specialist</th>
+<th style="text-align: center;">Effect</th>
+<th style="text-align: center;">Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">Gunner (Shoot d8+)</td>
+<td style="text-align: center;">+1 d6 to this ship’s attacks</td>
+<td style="text-align: center;">1 pt</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Pilot (Pilot d8+)</td>
+<td style="text-align: center;">+1 d6 to this ship’s Evasion and boarding/chase rolls</td>
+<td style="text-align: center;">1 pt</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Engineer (Repair d8+)</td>
+<td style="text-align: center;">+1 d6 to this ship’s Repair actions</td>
+<td style="text-align: center;">1 pt</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Hacker (Hack d8+)</td>
+<td style="text-align: center;">+1 d6 to this ship’s Hack actions</td>
+<td style="text-align: center;">1 pt</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Commander (Command d8+)</td>
+<td style="text-align: center;">+1 d6 to this ship’s Command actions</td>
+<td style="text-align: center;">1 pt</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Boarding Party</td>
+<td style="text-align: center;">3-character squad, built per 24XX Skirmish rules from a separate 15-point budget</td>
+<td style="text-align: center;">2 pts</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="campaigns-fleets" class="level2">
+<h2 class="anchored" data-anchor-id="campaigns-fleets">CAMPAIGNS &amp; FLEETS</h2>
+<section id="your-flotilla" class="level3">
+<h3 class="anchored" data-anchor-id="your-flotilla">YOUR FLOTILLA</h3>
+<p>Maintain a persistent roster instead of building a squadron per engagement:</p>
+<ul>
+<li><strong>Starting Flotilla</strong>: 3 ships with 12 points total.</li>
+<li><strong>Flotilla Limit</strong>: Maximum 6 active ships.</li>
+<li><strong>Reserves</strong>: Unlimited mothballed or damaged ships awaiting repair or a buyer.</li>
+</ul>
+</section>
+<section id="fleet-roles" class="level3">
+<h3 class="anchored" data-anchor-id="fleet-roles">FLEET ROLES</h3>
+<p><strong>Combat Roles</strong>: Flagship (commands the squadron), Striker (Fighter/Racer, fast attack), Line Ship (Cruiser/Freighter, the anvil).</p>
+<p><strong>Support Roles</strong>: Quartermaster (supply and repair between missions), Fixer (finds jobs and buyers), Spy (intel on rival flotillas and factions), Engineer (fleet-wide refit and upgrade planning).</p>
+</section>
+<section id="fleet-base" class="level3">
+<h3 class="anchored" data-anchor-id="fleet-base">FLEET BASE</h3>
+<p>A flotilla operates from a home port, a mobile depot ship, or nothing but reputation and open space. Track:</p>
+<ul>
+<li><strong>Facilities</strong>: Drydock (repair a ship fully between missions instead of module-by-module), Refit Bay (swap ship upgrades between missions), Armory (stockpile weapon upgrades).</li>
+<li><strong>Debt</strong>: Start with 2d6 × 10 ₡ owed on financed hulls, per Oddspace’s 0.5%-of-value monthly payment rule.</li>
+</ul>
+</section>
+<section id="campaign-turn-sequence" class="level3">
+<h3 class="anchored" data-anchor-id="campaign-turn-sequence">CAMPAIGN TURN SEQUENCE</h3>
+<ol type="1">
+<li><strong>Upkeep</strong>: Pay ship financing and crew expenses; repair what a Drydock allows; advance ongoing threads.</li>
+<li><strong>Fleet Actions</strong>: Each ship not on the mission picks one: Find Work, Trade (buy/sell upgrades), Refit, Recruit crew, Investigate a rival or a lead, Lay Low (reduce Heat).</li>
+<li><strong>Travel</strong>: Choose a destination system; roll Oddspace Transit or use a WAN node per 74XX Oddspace’s Travel rules; resolve arrival contingencies.</li>
+<li><strong>Mission</strong>: Select or roll the engagement, run the Fleet Skirmish battle using the core rules above, resolve rewards and consequences.</li>
+<li><strong>Post-Mission</strong>: Award XP, adjust faction standing, generate story hooks, check Heat and Notoriety.</li>
+</ol>
+</section>
+<section id="ship-crew-development" class="level3">
+<h3 class="anchored" data-anchor-id="ship-crew-development">SHIP &amp; CREW DEVELOPMENT</h3>
+<p><strong>Individual XP</strong>: A crew member survives a mission (1), a ship achieves its role’s objective (1), a standout maneuver or shot (1), a major setback survived (1).</p>
+<p><strong>Fleet XP</strong>: Complete a mission (2, split among crews present), exceptional success — enemy squadron destroyed with no losses (+1 bonus), advance a major story arc (3, split).</p>
+<p><strong>Spending XP</strong>:</p>
+<ul>
+<li><strong>Crew Skill Improvement</strong> (5 XP): d8→d10→d12.</li>
+<li><strong>New Crew Specialist</strong> (3 XP): Add a Gunner/Pilot/Engineer/Hacker/Commander at d8 to a ship.</li>
+<li><strong>Ship Upgrade</strong> (Variable ₡): Buy a new system from SHIP WEAPONS &amp; SYSTEMS.</li>
+<li><strong>Hull Refit</strong> (4 XP + ₡): Trade a ship for a different type of comparable point cost, representing a captured or purchased replacement.</li>
+</ul>
+</section>
+<section id="advancement-tracks" class="level3">
+<h3 class="anchored" data-anchor-id="advancement-tracks">ADVANCEMENT TRACKS</h3>
+<p><strong>Escort Command</strong> (Fighter/Racer progression): Rank 1 — ignore the first Setback this ship suffers per mission. Rank 2 — attack a second target the same turn at −1 die size. Rank 3 — once per mission, act out of turn order to intercept an incoming attack meant for an ally.</p>
+<p><strong>Line Captain</strong> (Freighter/Cruiser progression): Rank 1 — this ship’s Armor Plating (if fitted) absorbs a second extra Hit. Rank 2 — allies within Close range add +1 d6 to Evasion. Rank 3 — the ship’s self-destruct or overload becomes a controlled weapon: once, deal a Hit to every ship at Close range when this one goes Derelict.</p>
+<p><strong>Fleet Coordinator</strong> (Commander progression): Rank 1 — Command actions affect two crew members instead of one. Rank 2 — once per mission, reroll a failed Command action. Rank 3 — the flotilla’s Flagship, if present, grants +1 die size to one ally’s action once per round instead of once per mission.</p>
+</section>
+<section id="mission-generation" class="level3">
+<h3 class="anchored" data-anchor-id="mission-generation">MISSION GENERATION</h3>
+<p>Roll d20 for client, d20 for mission type, d20 for location, d20 for complication.</p>
+<section id="client" class="level4">
+<h4 class="anchored" data-anchor-id="client">Client</h4>
+<ol type="1">
+<li>Fleet Admiral of the Royal Guard, Empire of Wrulis, testing a new captain</li>
+<li>Hetsu clan elder of the Confederacy of Enthor, protecting extraction rights</li>
+<li>Elyros colony council, acting without Commonwealth authorization</li>
+<li>Terran Compact station commander, out of their depth</li>
+<li>Technocratic Union researcher, needs a discreet extraction from Skopalia territory</li>
+<li>Void Consortium fixer, brokering a job neither side will admit to</li>
+<li>Galactic Coalition of Peace observer, wants a dispute resolved without escalation</li>
+<li>Litharian trade envoy, needs a shipment of irreplaceable components protected</li>
+<li>Omalian Collective representative, leveraging luminaite access</li>
+<li>United Federation of Avaros logistics officer, coordinating a multi-species convoy</li>
+<li>Dominion of Aquilaria agent, working an angle nobody’s cleared</li>
+<li>Independent salvage captain, chasing a lead on a Xalith wreck</li>
+<li>Disgraced Wrulis Imperial officer, working outside the chain of command</li>
+<li>Enthor clan rival to the last client, settling an old score</li>
+<li>A Commonwealth lineage faction, undermining central Elyros policy</li>
+<li>A Terran Compact diaspora contact, calling in an old favor</li>
+<li>An unaligned frontier settlement, defending itself with no formal backing</li>
+<li>A Void Consortium rival contractor, this time as an obstacle, not a client</li>
+<li>An Order of Ascendancy researcher, chasing pre-collapse tech near the Xalith Rift</li>
+<li>Roll twice; the clients have conflicting goals</li>
+</ol>
+</section>
+<section id="mission-type" class="level4">
+<h4 class="anchored" data-anchor-id="mission-type">Mission Type</h4>
+<ol type="1">
+<li>Intercept a smuggling run through a Dead zone</li>
+<li>Escort a convoy through contested space</li>
+<li>Break a blockade on a besieged colony</li>
+<li>Raid an enemy supply line</li>
+<li>Defend a WAN node from seizure</li>
+<li>Investigate a vessel gone silent</li>
+<li>Recover salvage from a Xalith-era wreck</li>
+<li>Extract a defector or informant under fire</li>
+<li>Enforce (or break) a quarantine</li>
+<li>Escort a diplomatic vessel through disputed territory</li>
+<li>Hunt a pirate or raider squadron</li>
+<li>Secure a newly surveyed resource field</li>
+<li>Respond to a distress call that turns out to be a trap</li>
+<li>Sabotage an enemy shipyard or drydock</li>
+<li>Hold a chokepoint against overwhelming numbers</li>
+<li>Board and seize a high-value vessel</li>
+<li>Screen a larger fleet’s withdrawal</li>
+<li>Provoke or prevent an incident at a contested border</li>
+<li>Deliver a WAN node repair crew safely under fire</li>
+<li>Fleet-scale engagement: both sides commit everything</li>
+</ol>
+</section>
+<section id="location" class="level4">
+<h4 class="anchored" data-anchor-id="location">Location</h4>
+<ol type="1">
+<li>The Three Borders, Large Magellanic Cloud</li>
+<li>The Supernova Corridor, Small Magellanic Cloud</li>
+<li>The Tarantula Nebula extraction zone</li>
+<li>The Xalith Rift, Triangulum</li>
+<li>The Hetsusian Enclave</li>
+<li>The Skopalian Cluster</li>
+<li>Elyrian Prime approach</li>
+<li>Sol Station Lagrange-4 and its transit lanes</li>
+<li>A contested WAN node, ownership unclear</li>
+<li>An asteroid mining field</li>
+<li>A derelict shipyard</li>
+<li>Open space along a major trade route</li>
+<li>A quarantined system’s edge</li>
+<li>A newly surveyed field under dispute</li>
+<li>A refugee convoy’s route</li>
+<li>A gravity well near a gas giant</li>
+<li>A dead zone with no WAN coverage</li>
+<li>A Void Consortium waystation</li>
+<li>A GCP-administered neutral zone</li>
+<li>Deep space, no jurisdiction, no witnesses</li>
+</ol>
+</section>
+<section id="complication" class="level4">
+<h4 class="anchored" data-anchor-id="complication">Complication</h4>
+<ol type="1">
+<li>Time limit before a disaster compounds</li>
+<li>A ship in the squadron is a defector or informant</li>
+<li>A critical system fails at the worst moment</li>
+<li>Civilian or refugee vessels are caught in the crossfire</li>
+<li>Conflicting orders from two authorities</li>
+<li>A rival flotilla leads the opposition</li>
+<li>A moral dilemma with no clean resolution</li>
+<li>Intelligence on enemy strength is wrong</li>
+<li>An environmental hazard changes the terms mid-fight</li>
+<li>Political fallout hinges on how the fight looks, not just who wins</li>
+<li>A personal connection to the mission surfaces</li>
+<li>Fuel or ammunition runs short</li>
+<li>A communications blackout strands the squadron</li>
+<li>An unexpected ally arrives with its own agenda</li>
+<li>Legal or treaty restrictions complicate the obvious move</li>
+<li>A key crew member is wounded or a ship is Crippled early</li>
+<li>New information changes what victory means</li>
+<li>Multiple factions are pursuing the same objective</li>
+<li>The flotilla’s reputation is on the line, not just the mission</li>
+<li>A personal grudge motivates the opposing captain</li>
+</ol>
+</section>
+</section>
+<section id="faction-system" class="level3">
+<h3 class="anchored" data-anchor-id="faction-system">FACTION SYSTEM</h3>
+<p>Track standing (−3 to +3) with the major powers of the Five Galaxies:</p>
+<p><strong>Empire of Wrulis</strong>: Allied grants Royal Guard escort and hyperion fuel access. Enemy means Imperial patrols treat the flotilla as a hostile target on sight.</p>
+<p><strong>Confederacy of Enthor</strong>: Allied grants clan-brokered passage and extraction rights. Enemy means individual clans, not a unified navy, come after the flotilla piecemeal and unpredictably.</p>
+<p><strong>Commonwealth of Elyros</strong>: Allied grants Triangulum/SMC port access and colony-council goodwill. Enemy means individual colonies, not the central Commonwealth, may act against the flotilla without official sanction.</p>
+<p><strong>Terran Compact</strong>: Allied grants access through Sol Station Lagrange-4 and diaspora contacts. Enemy means the flotilla is locked out of the Compact’s narrow but well-defended slice of Orion’s Arm.</p>
+<p><strong>Technocratic Union of Skopalia</strong>: Allied grants gravitite access and Triangulum research contracts. Enemy means the Union’s technical edge shows up as tougher countermeasures and better-crewed opposition.</p>
+<p><strong>United Federation of Avaros</strong>: Allied grants logistics support and route access across the Milky Way. Enemy means Avaros convoys and patrols treat the flotilla as a threat to coordinate against.</p>
+<p><strong>Void Consortium</strong>: Allied grants off-book jobs, salvage rights, and no questions asked. Enemy means the flotilla’s own supply chain and buyers quietly dry up.</p>
+<p><strong>Galactic Coalition of Peace</strong>: Allied grants procedural cover and dispute-registry standing. Enemy means no neutral party will vouch for the flotilla when it matters.</p>
+<ul>
+<li><strong>+3 Allied</strong>: Steady contracts, fuel and repair access, active protection.</li>
+<li><strong>+1 Friendly</strong>: Minor benefits, occasional work.</li>
+<li><strong>0 Neutral</strong>: Normal interactions.</li>
+<li><strong>−1 Hostile</strong>: Restricted access, increased scrutiny.</li>
+<li><strong>−3 Enemy</strong>: Active opposition, patrols hunt the flotilla on sight.</li>
+</ul>
+</section>
+<section id="advanced-campaign-rules" class="level3">
+<h3 class="anchored" data-anchor-id="advanced-campaign-rules">ADVANCED CAMPAIGN RULES</h3>
+<p><strong>Heat &amp; Notoriety</strong>: Reused directly from 74XX Oddspace. Heat is per-jurisdiction and cools with time or a made-right situation; Notoriety is galactic and compounds. A destroyed ship with witnesses raises Notoriety regardless of who started the fight.</p>
+<p><strong>Fuel</strong>: Track per ship as full, adequate, low, or empty, per Oddspace’s Fuel rule. A flotilla with a ship running empty mid-engagement can’t retreat that ship past Close range.</p>
+<p><strong>Flotilla Status</strong>: Pristine (all ships at full capability), Functional (normal operations), Damaged (−1 to all fleet actions until a Drydock turn), Critical (one more bad mission risks losing a ship permanently).</p>
+</section>
+<section id="campaign-victory-conditions" class="level3">
+<h3 class="anchored" data-anchor-id="campaign-victory-conditions">CAMPAIGN VICTORY CONDITIONS</h3>
+<p><strong>Debt-Free</strong>: Clear all ship financing and maintain it for 5 turns. <strong>Territory</strong>: Establish and hold standing with a major faction at +3. <strong>Vengeance</strong>: Destroy or capture a specific nemesis flotilla or officer. <strong>Discovery</strong>: Recover or map a major Xalith-era find. <strong>Legacy</strong>: Establish lasting change reflected in the setting, a broken blockade, a secured trade route, a toppled monopoly.</p>
+</section>
+<section id="quick-reference" class="level3">
+<h3 class="anchored" data-anchor-id="quick-reference">QUICK REFERENCE</h3>
+<p><strong>Campaign Turn</strong>: Upkeep → Fleet Actions → Travel → Mission → Post-Mission.</p>
+<p><strong>XP Costs</strong>: Skill Improvement 5, New Specialist 3, Hull Refit 4 + ₡.</p>
+<p><strong>Faction Standing</strong>: +3 Allied, +1 Friendly, 0 Neutral, −1 Hostile, −3 Enemy.</p>
+</section>
+</section>
+<section id="solo-rules" class="level2">
+<h2 class="anchored" data-anchor-id="solo-rules">SOLO RULES</h2>
+<p>Play against an AI-controlled flotilla using dice and decision trees, optionally flavored by faction (see AI PERSONALITY VARIANTS).</p>
+<section id="setup" class="level3">
+<h3 class="anchored" data-anchor-id="setup">SETUP</h3>
+<ul>
+<li><strong>Your Squadron</strong>: Build normally with 20 points.</li>
+<li><strong>AI Squadron</strong>: Use a template below, or roll d6 for type: 1–2 Assault, 3–4 Balanced, 5–6 Specialist. AI always gets 20 points.</li>
+</ul>
+</section>
+<section id="ai-squadron-templates" class="level3">
+<h3 class="anchored" data-anchor-id="ai-squadron-templates">AI SQUADRON TEMPLATES</h3>
+<p><strong>ASSAULT SQUADRON (20 PTS)</strong>: 1× Cruiser with Extra Weapon Battery (12 pts) · 2× Fighter (10 pts) — over by 2, drop one Fighter’s crew specialist to balance, or field 1 Cruiser (10 pts) + 2 Fighter (10 pts).</p>
+<p><strong>BALANCED SQUADRON (20 PTS)</strong>: 1× Cruiser (10 pts) · 1× Trader with Armor Plating (6 pts) · 1× Racer with Gunner (4 pts).</p>
+<p><strong>SPECIALIST SQUADRON (20 PTS)</strong>: 1× Freighter with Screen and Boarding Party (8 pts) · 1× Explorer with Countermeasure Suite (7 pts) · 1× Courier with Drive Booster (6 pts) — over by 1; drop the Drive Booster to balance at 20.</p>
+</section>
+<section id="ai-turn-sequence" class="level3">
+<h3 class="anchored" data-anchor-id="ai-turn-sequence">AI TURN SEQUENCE</h3>
+<p><strong>1. Priority</strong>: Roll d6 — 1–2 Aggressive (attack), 3–4 Objective (mission goals), 5–6 Tactical (positioning/support).</p>
+<p><strong>2. Activation Order</strong>: Aggressive — the ship best positioned to attack goes first. Objective — ships closest to the objective go first. Tactical — support and Command ships go first.</p>
+<p><strong>3. Per-Ship Action</strong>:</p>
+<p><em>Target Selection</em>: (1) a Grazed or Crippled enemy ship in range, (2) the closest enemy ship in range, (3) no target — close the range or move toward the objective.</p>
+<p><em>Action Selection</em> (roll d6, +2 if it matches this turn’s priority):</p>
+<ul>
+<li><strong>Combat</strong>: 1–3 Close range then attack if possible. 4–5 Attack, then reposition. 6+ Use a system (Hack/Command) then attack.</li>
+<li><strong>Objective</strong>: 1–2 Move toward objective. 3–4 Interact if in position. 5–6 Attack, then move to objective.</li>
+<li><strong>Support</strong>: 1–3 Reposition to protect a squadron-mate. 4–5 Repair or Command. 6+ Hold position and Evade.</li>
+</ul>
+</section>
+<section id="ai-behavior-rules" class="level3">
+<h3 class="anchored" data-anchor-id="ai-behavior-rules">AI BEHAVIOR RULES</h3>
+<p><strong>Movement</strong>: Crippled ships fall back toward the map edge. Fighters and Racers press range down to Close. Cruisers and Freighters hold Medium range and let escorts screen them. Support ships stay behind the line.</p>
+<p><strong>Targeting priority</strong>: (1) a ship it can Cripple or destroy this turn, (2) a ship threatening the AI’s objective, (3) the closest ship in range, (4) the highest apparent threat (Cruisers, then anything with a Boarding Party).</p>
+<p><strong>Specialists</strong>: Engineers repair the nearest Grazed squadron-mate. Hackers target the enemy ship most likely to be evading (highest Agility). Commanders boost whichever ship is about to make the AI’s most important roll this round.</p>
+</section>
+<section id="mission-specific-ai-behavior" class="level3">
+<h3 class="anchored" data-anchor-id="mission-specific-ai-behavior">MISSION-SPECIFIC AI BEHAVIOR</h3>
+<p><strong>Fleet Engagement</strong>: Concentrates fire on isolated ships; falls back on any ship that goes Crippled. AI wins by leaving the player with no operational ship.</p>
+<p><strong>Blockade Run</strong>: Positions between the runner and the exit edge; the fastest AI ship shadows the runner specifically. AI wins by Crippling the runner before it exits.</p>
+<p><strong>Convoy Raid</strong>: Escort ships screen the convoy; the convoy itself always Evades rather than fights. AI wins if the raiders fail to Cripple or board half the convoy.</p>
+<p><strong>Node Control</strong>: Turns 1–2 rush the node; turn 3+ defend it and attack approachers. AI wins holding it 2 consecutive rounds.</p>
+<p><strong>Boarding Action</strong>: The defending ship’s crew fights to hold the bridge; other AI ships try to disengage boarding craft before they grapple. AI wins by holding the bridge to the round limit.</p>
+</section>
+<section id="ai-difficulty-scaling" class="level3">
+<h3 class="anchored" data-anchor-id="ai-difficulty-scaling">AI DIFFICULTY SCALING</h3>
+<p><strong>Easy</strong>: AI rolls one die size smaller for attacks. −1 to priority rolls. Player wins activation ties.</p>
+<p><strong>Normal</strong>: Rules as written.</p>
+<p><strong>Hard</strong>: AI ships get Armor Plating for free, can activate 2 ships simultaneously once per turn, +1 to all skill rolls.</p>
+<p><strong>Nightmare</strong>: AI squadron costs 24 points. AI always wins initiative ties. Environmental hazards favor the AI.</p>
+</section>
+<section id="random-events" class="level3">
+<h3 class="anchored" data-anchor-id="random-events">RANDOM EVENTS</h3>
+<p>Roll d6 at the start of each round after Round 1:</p>
+<ol type="1">
+<li><strong>Reinforcements</strong>: AI gets 1 additional ship (basic Racer or Fighter, no upgrades).</li>
+<li><strong>System Malfunction</strong>: A random player ship’s weapon system jams (skip next attack).</li>
+<li><strong>Environmental Shift</strong>: A hazard (debris field, ion storm) appears at map center.</li>
+<li><strong>Intel Breakthrough</strong>: Player gains +1 die size to next skill roll of choice.</li>
+<li><strong>Tactical Advantage</strong>: AI gets an extra activation this round.</li>
+<li><strong>No Event</strong>: Continue as normal.</li>
+</ol>
+</section>
+<section id="campaign-rules-solo" class="level3">
+<h3 class="anchored" data-anchor-id="campaign-rules-solo">CAMPAIGN RULES (SOLO)</h3>
+<p><strong>Progression</strong>: Victory grants 2 XP; defeat grants 1 XP; a Perfect Victory (no ship worse than Grazed) grants 3 XP.</p>
+<p><strong>Ship Damage</strong>: When a ship goes Derelict, roll d6 — 1–2 Lost (destroyed or captured, remove from roster), 3–4 In Drydock (misses next mission), 5–6 Field Repair (returns next mission Grazed).</p>
+</section>
+<section id="ai-personality-variants" class="level3">
+<h3 class="anchored" data-anchor-id="ai-personality-variants">AI PERSONALITY VARIANTS</h3>
+<p><strong>THE ROYAL GUARD</strong> <em>(Empire of Wrulis)</em>: Always Assault squadrons. Aggressive priority more likely (1–3 on d6). +1 to Firepower rolls; never retreats a Cruiser.</p>
+<p><strong>THE CLAN RAIDERS</strong> <em>(Confederacy of Enthor)</em>: Always includes at least one Fighter or Racer. Tactical priority more likely (1–3 on d6). Breaks off and flees once its Flagship-equivalent is Crippled, rather than fighting to the last hull.</p>
+<p><strong>THE TECHNOCRATIC FLEET</strong> <em>(Technocratic Union of Skopalia)</em>: Always includes a Hacker specialist. +1 to Hack and Repair rolls. Prioritizes disabling the player’s most upgraded ship over the closest one.</p>
+<p><strong>THE CONTRACTOR FLOTILLA</strong> <em>(Void Consortium)</em>: Uses combined-arms tactics. Always includes a Boarding Party. Disengages and flees if reduced to one operational ship — the job isn’t worth dying for.</p>
+<p><strong>THE COMMONWEALTH DEFENSE FORCE</strong> <em>(Commonwealth of Elyros)</em>: Always Balanced squadrons. Objective priority more likely (1–3 on d6). Prioritizes protecting civilian or convoy ships over pressing an attack.</p>
+</section>
+<section id="quick-reference-solo" class="level3">
+<h3 class="anchored" data-anchor-id="quick-reference-solo">QUICK REFERENCE (SOLO)</h3>
+<p><strong>AI Turn</strong>: Roll d6 priority (1–2 Aggressive, 3–4 Objective, 5–6 Tactical) → activate in priority order → each ship: select target → roll for action → execute.</p>
+<p><strong>Target Priority</strong>: Crippleable now → objective threats → closest in range → highest threat.</p>
+<p><strong>Difficulty Mods</strong>: Easy −1 die size to AI attacks. Hard free Armor Plating + 1 HP-equivalent. Nightmare 24 points + wins ties.</p>
+</section>
+</section>
+<section id="addendum-switching-from-oddspace" class="level2">
+<h2 class="anchored" data-anchor-id="addendum-switching-from-oddspace">ADDENDUM: SWITCHING FROM ODDSPACE</h2>
+<p>Play 74XX Oddspace as your default. Drop into Fleet Skirmish when a fight needs a map, positions, and turns among multiple ships. Return to freeform once it’s resolved.</p>
+<section id="when-to-switch" class="level3">
+<h3 class="anchored" data-anchor-id="when-to-switch">WHEN TO SWITCH</h3>
+<p>Most single-ship encounters resolve fine under Oddspace’s own Ships in Combat rules: one round, one roll, one consequence. Switch to Fleet Skirmish only when a fight’s shape needs a squadron on a map: Fleet Engagement, Blockade Run, Convoy Raid, Node Control, Boarding Action, Salvage Race. If it doesn’t fit one, resolve it with a single Oddspace attack/Evasion exchange instead.</p>
+<p>One Oddspace conflict scene equals one Fleet Skirmish engagement, 3 to 5 rounds. Enter, fight it out, return. No switching mid-scene.</p>
+</section>
+<section id="ship-conversion" class="level3">
+<h3 class="anchored" data-anchor-id="ship-conversion">SHIP CONVERSION</h3>
+<p>Agility and Firepower carry over as-is; both games use the same dice. Crew specialist bonuses (Shoot d8+, Pilot d8+, and so on) carry over the same way.</p>
+<p>Don’t re-spend Fleet Skirmish’s squadron points on a ship already in play; those points balance a squadron built from scratch.</p>
+</section>
+<section id="opposition-conversion" class="level3">
+<h3 class="anchored" data-anchor-id="opposition-conversion">OPPOSITION CONVERSION</h3>
+<p>An Oddspace GM describes NPC ships by behavior, risk, and obstacle, not stats. Convert on the fly:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Oddspace opposition</th>
+<th style="text-align: left;">Fleet Skirmish stat block</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Minor obstacle, low risk</td>
+<td style="text-align: left;">Racer-equivalent (Agility d12, Firepower 0)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Dangerous risk, no real obstacle</td>
+<td style="text-align: left;">Fighter-equivalent (Agility d8, Firepower 2)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Obstacle and risk both present</td>
+<td style="text-align: left;">Trader-equivalent with Armor Plating</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Heavily obstacled or armored threat</td>
+<td style="text-align: left;">Cruiser-equivalent with Screen</td>
+</tr>
+</tbody>
+</table>
+<p>Keep the opposition’s established behavior as the AI’s priority. Don’t default to Aggressive just because a fight started.</p>
+</section>
+<section id="condition-conversion" class="level3">
+<h3 class="anchored" data-anchor-id="condition-conversion">CONDITION CONVERSION</h3>
+<p>Fleet Skirmish tracks module breaks and a Crippled/Derelict state, not a percentage. Read a ship’s state in four tiers.</p>
+<p><strong>Pristine</strong>: no broken modules. <strong>Grazed</strong>: one broken module. <strong>Crippled</strong>: rolls Firepower and Agility one size lower. <strong>Derelict</strong>: out of the fight, boardable without a grapple roll.</p>
+</section>
+<section id="narrative-to-tactical" class="level3">
+<h3 class="anchored" data-anchor-id="narrative-to-tactical">NARRATIVE TO TACTICAL</h3>
+<p><strong>Scene</strong>: pick the Fleet Skirmish mission from the scene’s stakes. A pursuit becomes a Chase resolved in Oddspace directly if it’s one ship against one ship; it becomes Blockade Run in Fleet Skirmish if a squadron is involved on either side.</p>
+<p><strong>Stakes</strong>: whatever was on the line in the scene, a cargo hold, a passenger, a WAN node’s access, carries forward as the Fleet Skirmish win condition, not a separate reward.</p>
+</section>
+<section id="returning-to-narrative" class="level3">
+<h3 class="anchored" data-anchor-id="returning-to-narrative">RETURNING TO NARRATIVE</h3>
+<p><strong>Condition</strong>: read each tier back into the fiction. Pristine and Grazed need nothing beyond a Repair action or a Drydock stop. Crippled means limping to the nearest port. Derelict is a ship lost, not necessarily a crew lost; per Oddspace’s Harm rule, favor inclusion over realism for anyone aboard.</p>
+<p><strong>Performance</strong>: fold good tactics into the GM’s judgment when handing out Oddspace’s single advancement, one skill increase and credits based on the risk tier. Don’t run a second XP track unless you’re using the CAMPAIGNS &amp; FLEETS structure above.</p>
+<p><strong>Result</strong>: let victory or defeat resolve the scene’s fictional question and feed back into whatever Oddspace was tracking: Heat, Notoriety, faction standing, the next job.</p>
+</section>
+</section>
+<section id="license" class="level2">
+<h2 class="anchored" data-anchor-id="license">LICENSE</h2>
+<p>24XX rules are CC BY Jason Tocci. 74XX Oddspace and the Five Galaxies setting are CC BY-SA Roberto Bisceglie. This module is CC BY-SA Roberto Bisceglie.</p>
+
+
+</section>
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div></div></section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/zeruhur\.icu\/the_five_galaxies\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Roberto Bisceglie — <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/zeruhur/the_five_galaxies/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Derived from <em>Plerion: The Five Galaxies</em></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

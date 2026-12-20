@@ -322,7 +322,7 @@ your new role and replace cadet gear with ₡5 of officer equipment.
 **Tactical Combat Roles**: Before a mission, choose:
 
 - **Assault**: +1 effect on direct attacks
-- **Recon**: Avoid first threat of the mission  
+- **Recon**: Avoid first threat of the mission\
 - **Support**: Assist twice per mission day
 - **Specialist**: Reroll once per scene using a chosen tag
 
@@ -598,7 +598,7 @@ location, d20 for complication:
 **Client**
 
 1.  Admiral Vressen Tal, stern commandant with high expectations
-2.  Captain Hayes, beloved flight instructor with war stories  
+2.  Captain Hayes, beloved flight instructor with war stories\
 3.  Lt. Commander Torres, tough-love combat trainer
 4.  Professor Chen, brilliant but absent-minded engineer
 5.  Cadet Morrison, top of class, insufferably perfect
